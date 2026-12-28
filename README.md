@@ -88,7 +88,7 @@ source venv/bin/activate
 You need to install `discord.py` (with voice support) and `yt-dlp`:
 
 ```bash
-pip install discord.py yt-dlp PyNaCl davey
+pip install discord.py yt-dlp PyNaCl davey==0.1.7
 ```
 
 Or use the `requirements.txt` file and install it via:
